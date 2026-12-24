@@ -1,0 +1,1 @@
+Open worlds/smart_line_following.wbt in Webots R2025a with Python configured. Run in real time. The robot follows the black track continuously. The initial search is left for this starting direction. Testing/Simulation_Test_Log.txt is the original preliminary log. See the validation report for the separate recovery test and AI disclosure.
